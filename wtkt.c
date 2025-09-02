@@ -1,8 +1,6 @@
 /*
 THE IDEA:
-In theory, leaving a single kernel thread alongside your worker threads
-would allow the kernel to perform IO/Hardware interfacing without
-having to interrupt user code to do what it needs to. Leaving a kernel
+In theory, Leaving a kernel
 thread would allow the kernel to perform its IO without having to steal 
 a thread that a program is using, speeding up kernel operations while 
 leaving user programs to do their task without interruption.
